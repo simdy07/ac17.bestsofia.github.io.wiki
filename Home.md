@@ -13,10 +13,10 @@ http://summer17.best.org.mk/
 http://www.best-erlangen.de/summer-course-2017/
 
 
-And the need to change our current site, which can be found in [[here](http://ac16.bestsofia.org/)]
+And I felt the urgency to change our current site, which I don`t want to keep for one more year. It can be found in [[here](http://ac16.bestsofia.org/)]
 
-So, while creating this repository, I cross my fingers for the following week, when I will present my site. 
-And I hope that the world will like it. :) 
+So, while I was creating this repository, I was crossing my fingers, hoping for the BEST next week. 
+I hope that the world will like it. But keep in mind, it is just the beginning. :) 
 
 [[page1](https://drive.google.com/drive/folders/0B-aMyuxUJSUETkd2SEtPZ1JvSk0)]
 [[page2](https://drive.google.com/drive/folders/0B-aMyuxUJSUETkd2SEtPZ1JvSk0)]
