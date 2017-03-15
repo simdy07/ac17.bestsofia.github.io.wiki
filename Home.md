@@ -18,6 +18,6 @@ And the need to change our current site, which can be found in [[here](http://ac
 So, while creating this repository, I cross my fingers for the following week, when I will present my site. 
 And I hope that the world will like it. :) 
 
-
-
-![](https://drive.google.com/drive/folders/0B-aMyuxUJSUETkd2SEtPZ1JvSk0)
+[[page1](https://drive.google.com/drive/folders/0B-aMyuxUJSUETkd2SEtPZ1JvSk0)]
+[[page2](https://drive.google.com/drive/folders/0B-aMyuxUJSUETkd2SEtPZ1JvSk0)]
+[[page3](https://drive.google.com/drive/folders/0B-aMyuxUJSUETkd2SEtPZ1JvSk0)]
